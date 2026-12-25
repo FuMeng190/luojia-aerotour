@@ -1,0 +1,11 @@
+# Ignore team archive, previews, and local-only build artifacts during Vercel upload
+云游珞珈_五人小组实训资料包
+云游珞珈_五人小组实训资料包.zip
+blender_preview
+docs
+scripts
+tests
+data/whu_osm_*.xml
+node_modules
+dist
+.DS_Store

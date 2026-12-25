@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "crs": "WGS84",
+  "simulationOnly": true,
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
+  "modelSha256": "4a86eebb714004f158d187066889de454ab37555458254b8b050b62bc9368abf",
+  "home": {
+    "lat": 30.53511,
+    "lng": 114.35194,
+    "pos": [
+      -9.5,
+      9.2,
+      11.8
+    ],
+    "lookAt": [
+      0.2,
+      0.5,
+      -1.2
+    ]
+  },
+  "flightAltitudeM": 108,
+  "physicalOrbitRadiusM": 12,
+  "pois": [
+    {
+      "id": "gate",
+      "scenePos": [
+        -12.07501,
+        0.03438,
+        9.96716
+      ],
+      "orbitRadius": 2.55,
+      "orbitHeight": 1.95,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 4189,
+      "lat": 30.5356931,
+      "lng": 114.3526968,
+      "elevation": 29.7,
+      "name": "武大牌坊",
+      "themes": [
+        "樱花经典线",
+        "民国建筑线"
+      ],
+      "narration": "从珞珈门出发，先看牌坊上方的“国立武汉大学”。绕到背面，文、法、理、工、农、医六个字一一排开。沿着牌坊中间的门洞望进去，校园之旅就从这里开始。",
+      "narrationSeconds": 17.8,
+      "measuredRoofElevation": 21.72
+    },
+    {
+      "id": "sakura",
+      "scenePos": [
+        1.22553,
+        0.59924,
+        -3.84923
+      ],
+      "orbitRadius": 2.73,
+      "orbitHeight": 2.1,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 4036,
+      "lat": 30.5419054,
+      "lng": 114.3596496,
+      "elevation": 59.7,
+      "name": "樱花大道",
+      "themes": [
+        "樱花经典线"
+      ],
+      "narration": "春天的樱花大道，一边是层层花枝，一边是依山而建的老斋舍。沿着道路慢慢向前，留意花丛中露出的拱门。穿过门洞，石阶一直通向樱顶。",
+      "narrationSeconds": 15.5,
+      "measuredRoofElevation": 49.96
+    },
+    {
+      "id": "library",
+      "scenePos": [
+        -1.62538,
+        0.92716,
+        -5.22351
+      ],
+      "orbitRadius": 2.91,
+      "orbitHeight": 1.95,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 2516,
+      "lat": 30.5425293,
+      "lng": 114.3581664,
+      "elevation": 71.5,
+      "name": "老图书馆",
+      "themes": [
+        "樱花经典线",
+        "民国建筑线"
+      ],
+      "narration": "顺着石阶来到狮子山顶，老图书馆的屋脊从树梢上方露了出来。试着沿屋檐环绕一周，看看中式屋顶怎样落在对称的楼身上，再回望脚下层层展开的老斋舍。",
+      "narrationSeconds": 17.2,
+      "measuredRoofElevation": 66.36
+    },
+    {
+      "id": "admin",
+      "scenePos": [
+        3.70795,
+        0.8092,
+        1.10776
+      ],
+      "orbitRadius": 2.55,
+      "orbitHeight": 2.1,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 4690,
+      "lat": 30.5396662,
+      "lng": 114.3609348,
+      "elevation": 63.7,
+      "name": "行政楼",
+      "themes": [
+        "民国建筑线"
+      ],
+      "narration": "九一二操场南边的行政楼，最早是武汉大学的工学院大楼。从操场上方向南望，先找到正中的入口，再把视线移向两翼，就能看清这组早期校园建筑的对称布局。",
+      "narrationSeconds": 17.8,
+      "measuredRoofElevation": 60.46
+    },
+    {
+      "id": "wanlin",
+      "scenePos": [
+        -2.70342,
+        0.44252,
+        2.87496
+      ],
+      "orbitRadius": 2.73,
+      "orbitHeight": 1.95,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 3552,
+      "lat": 30.5388784,
+      "lng": 114.3575913,
+      "elevation": 41.4,
+      "name": "万林艺术博物馆",
+      "themes": [
+        "樱花经典线"
+      ],
+      "narration": "在中心湖旁，万林艺术博物馆从树丛间探出一角。换个角度看看，悬挑的上层像一块伸向草地的岩石。把屋顶和身后的山坡放在同一幅画面里，轮廓格外分明。",
+      "narrationSeconds": 17.5,
+      "measuredRoofElevation": 42.13
+    },
+    {
+      "id": "lingbo",
+      "scenePos": [
+        11.74637,
+        0.02727,
+        -12.08187
+      ],
+      "orbitRadius": 2.91,
+      "orbitHeight": 2.1,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 2009,
+      "lat": 30.5456031,
+      "lng": 114.3651454,
+      "elevation": 29.2,
+      "name": "凌波门",
+      "themes": [
+        "樱花经典线",
+        "民国建筑线"
+      ],
+      "narration": "穿过凌波门，东湖的水面在眼前铺开。一段段细长的栈桥伸向湖中，也留在了许多武大学子的毕业照里。把镜头慢慢拉远，看看岸线怎样把校园和湖面连在一起。",
+      "narrationSeconds": 17.8,
+      "measuredRoofElevation": 21.36
+    },
+    {
+      "id": "laozhaishe",
+      "name": "老斋舍（樱花城堡）",
+      "lat": 30.54155,
+      "lng": 114.35865,
+      "elevation": 62.4,
+      "themes": [
+        "樱花经典线",
+        "民国建筑线"
+      ],
+      "narration": "紧邻樱花大道的老斋舍是武汉大学最具标志性的早期学生宿舍群。沿山势叠建的四栋楼体以拱门相连，屋顶绿瓦与花海交错，俯瞰宛如一座依山而筑的校园城堡。",
+      "scenePos": [
+        -0.69037,
+        0.49078,
+        -3.05511
+      ],
+      "orbitRadius": 2.55,
+      "orbitHeight": 1.95,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 3516,
+      "narrationSeconds": 17.8,
+      "measuredRoofElevation": 44.54
+    },
+    {
+      "id": "lixuelou",
+      "name": "理学楼",
+      "lat": 30.54032,
+      "lng": 114.35962,
+      "elevation": 65.0,
+      "themes": [
+        "民国建筑线"
+      ],
+      "narration": "理学楼坐落于狮子山腰，与工学院、文学院遥相呼应。庄重的石质立面与对称中轴体现出民国时期校园规划的严谨秩序，透过树冠缝隙还能望见屋脊线条。",
+      "scenePos": [
+        1.17994,
+        0.56147,
+        -0.33381
+      ],
+      "orbitRadius": 2.73,
+      "orbitHeight": 2.1,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 4532,
+      "narrationSeconds": 17.0,
+      "measuredRoofElevation": 48.07
+    },
+    {
+      "id": "songqing",
+      "name": "宋卿体育馆",
+      "lat": 30.53875,
+      "lng": 114.36135,
+      "elevation": 54.8,
+      "themes": [
+        "民国建筑线"
+      ],
+      "narration": "九一二操场东侧的宋卿体育馆以大跨度拱形屋面闻名，是民国校园建筑中兼具力学美感与文化记忆的代表作。低空斜视角下，山墙轮廓与周围林荫层次分明。",
+      "scenePos": [
+        4.51132,
+        0.71626,
+        3.13666
+      ],
+      "orbitRadius": 2.91,
+      "orbitHeight": 1.95,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 4054,
+      "narrationSeconds": 17.2,
+      "measuredRoofElevation": 55.81
+    },
+    {
+      "id": "playground",
+      "name": "九一二操场",
+      "lat": 30.54052,
+      "lng": 114.36125,
+      "elevation": 58.0,
+      "themes": [
+        "樱花经典线"
+      ],
+      "narration": "九一二操场被樱顶、行政楼与体育馆环抱，是武大最开阔的中央活动空间。从高空环视一圈，可以同时将四周红墙绿瓦的历史建筑群尽收眼底。",
+      "scenePos": [
+        4.30682,
+        0.48059,
+        -0.78726
+      ],
+      "orbitRadius": 2.55,
+      "orbitHeight": 2.1,
+      "lookAtOffset": [
+        0.0,
+        -0.08,
+        0.0
+      ],
+      "nearbyGaussians": 5398,
+      "narrationSeconds": 15.8,
+      "measuredRoofElevation": 44.03
+    }
+  ],
+  "noFlyZones": [
+    {
+      "id": "training-west",
+      "name": "教学区模拟禁飞区",
+      "kind": "NO_FLY",
+      "polygon": [
+        [
+          114.35474,
+          30.53681
+        ],
+        [
+          114.35569,
+          30.53688
+        ],
+        [
+          114.35552,
+          30.53771
+        ],
+        [
+          114.35466,
+          30.53751
+        ]
+      ]
+    },
+    {
+      "id": "training-east",
+      "name": "湖畔模拟限高区",
+      "kind": "HEIGHT_LIMIT",
+      "maxAltitudeM": 80,
+      "polygon": [
+        [
+          114.36127,
+          30.54258
+        ],
+        [
+          114.36262,
+          30.54278
+        ],
+        [
+          114.36273,
+          30.54372
+        ],
+        [
+          114.36179,
+          30.5441
+        ],
+        [
+          114.36113,
+          30.54355
+        ]
+      ]
+    }
+  ],
+  "fixedOrder": [
+    "gate",
+    "wanlin",
+    "songqing",
+    "admin",
+    "playground",
+    "lixuelou",
+    "laozhaishe",
+    "sakura",
+    "library",
+    "lingbo"
+  ]
+}

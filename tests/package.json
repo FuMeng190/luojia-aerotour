@@ -1,0 +1,7 @@
+{
+  "name":"luojia-core-checks",
+  "private":true,
+  "type":"commonjs",
+  "scripts":{"build":"tsc -p tsconfig.json","test":"npm run build && node --test core.test.cjs"},
+  "devDependencies":{"typescript":"5.8.3"}
+}

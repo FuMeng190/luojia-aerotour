@@ -1,0 +1,11 @@
+{
+  "modelSha256": "4a86eebb714004f158d187066889de454ab37555458254b8b050b62bc9368abf",
+  "benchmarkSha256": "eb1f93791fbdd1561e0baa66ded6ce4717a00fd1a39901c44156ff7b778c8c7e",
+  "dataSha256": "feb7e6886b6c87c9e5cad5541d73f5001cac4d7bb21c0f043abd632437c2a82f",
+  "cameraViews": 48,
+  "photos": 5,
+  "pairedScenarios": 57,
+  "figures": 2,
+  "minCenterAlpha": 0.9242,
+  "minFrameAlpha": 0.8619
+}

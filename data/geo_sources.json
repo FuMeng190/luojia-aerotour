@@ -1,0 +1,53 @@
+{
+  "pois": {
+    "gate": {
+      "lat": 30.5356931,
+      "lng": 114.3526968,
+      "elevation": 29.7,
+      "method": "footprint centroid",
+      "osm": "https://www.openstreetmap.org/way/1389860246"
+    },
+    "sakura": {
+      "lat": 30.5419054,
+      "lng": 114.3596496,
+      "elevation": 59.7,
+      "method": "halfway along road",
+      "osm": "https://www.openstreetmap.org/way/103938246"
+    },
+    "library": {
+      "lat": 30.5425293,
+      "lng": 114.3581664,
+      "elevation": 71.5,
+      "method": "footprint centroid",
+      "osm": "https://www.openstreetmap.org/way/103753737"
+    },
+    "admin": {
+      "lat": 30.5396662,
+      "lng": 114.3609348,
+      "elevation": 63.7,
+      "method": "footprint centroid",
+      "osm": "https://www.openstreetmap.org/way/103753740"
+    },
+    "wanlin": {
+      "lat": 30.5388784,
+      "lng": 114.3575913,
+      "elevation": 41.4,
+      "method": "footprint centroid",
+      "osm": "https://www.openstreetmap.org/way/103752732"
+    },
+    "lingbo": {
+      "lat": 30.5456031,
+      "lng": 114.3651454,
+      "elevation": 29.2,
+      "method": "node",
+      "osm": "https://www.openstreetmap.org/node/1199819110"
+    }
+  },
+  "elevation": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N30/N30E114.hgt.gz",
+  "interpolation": "bilinear, arcsecond grid, m",
+  "extracts": [
+    "https://api.openstreetmap.org/api/0.6/map?bbox=114.345,30.528,114.355,30.539",
+    "https://api.openstreetmap.org/api/0.6/map?bbox=114.354,30.526,114.373,30.549"
+  ],
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright"
+}

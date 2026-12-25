@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target":"ES2020","module":"CommonJS","strict":true,"lib":["DOM","ES2020"],
+    "outDir":".build","rootDir":"../src/core","skipLibCheck":true,
+    "noUnusedLocals":true,"noEmitOnError":true
+  },
+  "include":["../src/core/**/*.ts"]
+}

@@ -1,0 +1,37 @@
+{
+  "DJI_0088.JPG": {
+    "laplacianVariance": 693.5373531200572,
+    "sharpness": 85.24960168825942,
+    "exposure": 98.94125644235572,
+    "composition": 79.13294011123759,
+    "total": 87.82793272023285
+  },
+  "DJI_0118.JPG": {
+    "laplacianVariance": 358.70504375399406,
+    "sharpness": 74.93237191340982,
+    "exposure": 92.368612428789,
+    "composition": 61.82388593187492,
+    "total": 76.88612257263986
+  },
+  "DJI_0148.JPG": {
+    "laplacianVariance": 342.8099022131824,
+    "sharpness": 74.07142772309896,
+    "exposure": 93.79353619886272,
+    "composition": 50.216432003372006,
+    "total": 74.02431133589636
+  },
+  "DJI_0178.JPG": {
+    "laplacianVariance": 380.06997313575016,
+    "sharpness": 76.00335824054277,
+    "exposure": 95.36393783096825,
+    "composition": 74.3290871671498,
+    "total": 81.39296434932217
+  },
+  "DJI_0208.JPG": {
+    "laplacianVariance": 313.43088832968414,
+    "sharpness": 72.3139251882936,
+    "exposure": 97.50228978061692,
+    "composition": 67.66939116543553,
+    "total": 78.70930106027608
+  }
+}

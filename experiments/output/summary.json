@@ -1,0 +1,318 @@
+{
+  "groups": {
+    "2": {
+      "n": 15,
+      "distanceM": {
+        "fixedMean": 4426.968766915154,
+        "customMean": 2722.1026520138685,
+        "customMin": 1567.26308208004,
+        "customMax": 3679.674167456726,
+        "retainedMean": 2722.1026520138685,
+        "savingPctMean": 38.51091355427133,
+        "reorderPctMean": 0.0
+      },
+      "durationS": {
+        "fixedMean": 659.618875472088,
+        "customMean": 375.67875803763144,
+        "customMin": 231.32381179590294,
+        "customMax": 495.3751974679887,
+        "retainedMean": 375.67875803763144,
+        "savingPctMean": 43.04608736844306,
+        "reorderPctMean": 0.0
+      },
+      "energyWh": {
+        "fixedMean": 31.103623166761324,
+        "customMean": 17.508973534821642,
+        "customMin": 10.892705165409089,
+        "customMax": 22.995060342046354,
+        "retainedMean": 17.508973534821642,
+        "savingPctMean": 43.70760782128913,
+        "reorderPctMean": 0.0
+      },
+      "batteryPct": {
+        "fixedMean": 51.83937194460222,
+        "customMean": 29.181622558036075,
+        "customMin": 18.154508609015146,
+        "customMax": 38.325100570077254,
+        "retainedMean": 29.181622558036075,
+        "savingPctMean": 43.707607821289145,
+        "reorderPctMean": 0.0
+      }
+    },
+    "3": {
+      "n": 20,
+      "distanceM": {
+        "fixedMean": 4426.968766915155,
+        "customMean": 3140.568322816727,
+        "customMin": 2279.0350579967853,
+        "customMax": 3785.031918297711,
+        "retainedMean": 3184.069125905316,
+        "savingPctMean": 29.058267899071502,
+        "reorderPctMean": 1.0857500186326312
+      },
+      "durationS": {
+        "fixedMean": 659.618875472088,
+        "customMean": 445.6949301559377,
+        "customMin": 338.003272053445,
+        "customMax": 526.2528795910607,
+        "retainedMean": 451.1325305420114,
+        "savingPctMean": 32.43144689621646,
+        "reorderPctMean": 0.9815194587153554
+      },
+      "energyWh": {
+        "fixedMean": 31.103623166761317,
+        "customMean": 20.863229985959123,
+        "customMin": 15.927362322928202,
+        "customMax": 24.555469335068924,
+        "retainedMean": 21.112453336987492,
+        "savingPctMean": 32.923473660604046,
+        "reorderPctMean": 0.9649513654642761
+      },
+      "batteryPct": {
+        "fixedMean": 51.83937194460223,
+        "customMean": 34.772049976598524,
+        "customMin": 26.545603871547005,
+        "customMax": 40.92578222511487,
+        "retainedMean": 35.18742222831249,
+        "savingPctMean": 32.923473660604046,
+        "reorderPctMean": 0.9649513654642761
+      }
+    },
+    "4": {
+      "n": 15,
+      "distanceM": {
+        "fixedMean": 4426.968766915154,
+        "customMean": 3482.6658195106497,
+        "customMin": 2582.4465875170335,
+        "customMax": 3960.466694389622,
+        "retainedMean": 3608.667869732745,
+        "savingPctMean": 21.330689171826357,
+        "reorderPctMean": 3.0479732861535456
+      },
+      "durationS": {
+        "fixedMean": 659.618875472088,
+        "customMean": 506.1650805106271,
+        "customMin": 393.63767651142507,
+        "customMax": 565.8901898704986,
+        "retainedMean": 521.9153367883889,
+        "savingPctMean": 23.26400906154095,
+        "reorderPctMean": 2.680299407436429
+      },
+      "energyWh": {
+        "fixedMean": 31.103623166761324,
+        "customMean": 23.779960439597478,
+        "customMin": 18.62245442296739,
+        "customMax": 26.51736128525826,
+        "retainedMean": 24.501847185661564,
+        "savingPctMean": 23.54601162667834,
+        "reorderPctMean": 2.6236911168731534
+      },
+      "batteryPct": {
+        "fixedMean": 51.83937194460222,
+        "customMean": 39.633267399329135,
+        "customMin": 31.03742403827898,
+        "customMax": 44.1956021420971,
+        "retainedMean": 40.83641197610261,
+        "savingPctMean": 23.546011626678347,
+        "reorderPctMean": 2.6236911168731494
+      }
+    },
+    "5": {
+      "n": 6,
+      "distanceM": {
+        "fixedMean": 4426.968766915154,
+        "customMean": 3806.8807689035834,
+        "customMin": 2878.1724129467225,
+        "customMax": 4064.2787436224567,
+        "retainedMean": 4024.423753270814,
+        "savingPctMean": 14.007056084194337,
+        "reorderPctMean": 5.089309557451554
+      },
+      "durationS": {
+        "fixedMean": 659.618875472088,
+        "customMean": 564.3999124526928,
+        "customMin": 448.3113679580851,
+        "customMax": 596.5746592925519,
+        "retainedMean": 591.5927854985966,
+        "savingPctMean": 14.435451525132196,
+        "reorderPctMean": 4.365604374917637
+      },
+      "energyWh": {
+        "fixedMean": 31.103623166761313,
+        "customMean": 26.59423879932393,
+        "customMin": 21.273513843321076,
+        "customMax": 28.068914696150806,
+        "retainedMean": 27.840578813927852,
+        "savingPctMean": 14.497939173389659,
+        "reorderPctMean": 4.2573183765225755
+      },
+      "batteryPct": {
+        "fixedMean": 51.8393719446022,
+        "customMean": 44.32373133220654,
+        "customMin": 35.45585640553512,
+        "customMax": 46.781524493584676,
+        "retainedMean": 46.40096468987975,
+        "savingPctMean": 14.497939173389673,
+        "reorderPctMean": 4.257318376522575
+      }
+    },
+    "6": {
+      "n": 1,
+      "distanceM": {
+        "fixedMean": 4426.968766915155,
+        "customMean": 4142.155464155705,
+        "customMin": 4142.155464155705,
+        "customMax": 4142.155464155705,
+        "retainedMean": 4426.968766915155,
+        "savingPctMean": 6.4335963896559605,
+        "reorderPctMean": 6.4335963896559605
+      },
+      "durationS": {
+        "fixedMean": 659.6188754720881,
+        "customMean": 624.0172126271568,
+        "customMin": 624.0172126271568,
+        "customMax": 624.0172126271568,
+        "retainedMean": 659.6188754720881,
+        "savingPctMean": 5.397308077251617,
+        "reorderPctMean": 5.397308077251617
+      },
+      "energyWh": {
+        "fixedMean": 31.103623166761317,
+        "customMean": 29.471880286368638,
+        "customMin": 29.471880286368638,
+        "customMax": 29.471880286368638,
+        "retainedMean": 31.103623166761317,
+        "savingPctMean": 5.246150493928403,
+        "reorderPctMean": 5.246150493928403
+      },
+      "batteryPct": {
+        "fixedMean": 51.8393719446022,
+        "customMean": 49.11980047728106,
+        "customMin": 49.11980047728106,
+        "customMax": 49.11980047728106,
+        "retainedMean": 51.8393719446022,
+        "savingPctMean": 5.246150493928415,
+        "reorderPctMean": 5.246150493928415
+      }
+    },
+    "all": {
+      "n": 57,
+      "distanceM": {
+        "fixedMean": 4426.968766915152,
+        "customMean": 3208.1812913470085,
+        "customMin": 1567.26308208004,
+        "customMax": 4142.155464155705,
+        "retainedMean": 3284.499151418343,
+        "savingPctMean": 27.530970732766974,
+        "reorderPctMean": 1.8316500596372127
+      },
+      "durationS": {
+        "fixedMean": 659.6188754720885,
+        "customMean": 458.80654155589383,
+        "customMin": 231.32381179590294,
+        "customMax": 624.0172126271568,
+        "retainedMean": 468.3462740648105,
+        "savingPctMean": 30.443691256177793,
+        "reorderPctMean": 1.6039616598703683
+      },
+      "energyWh": {
+        "fixedMean": 31.10362316676129,
+        "customMean": 21.502384603820733,
+        "customMin": 10.892705165409089,
+        "customMax": 29.471880286368638,
+        "retainedMean": 21.939622343812744,
+        "savingPctMean": 30.8685535169449,
+        "reorderPctMean": 1.5692009616745028
+      },
+      "batteryPct": {
+        "fixedMean": 51.83937194460216,
+        "customMean": 35.83730767303454,
+        "customMin": 18.154508609015146,
+        "customMax": 49.11980047728106,
+        "retainedMean": 36.5660372396879,
+        "savingPctMean": 30.868553516944907,
+        "reorderPctMean": 1.5692009616745022
+      }
+    },
+    "proper": {
+      "n": 56,
+      "distanceM": {
+        "fixedMean": 4426.968766915152,
+        "customMean": 3191.5031811182816,
+        "customMin": 1567.26308208004,
+        "customMax": 4064.2787436224567,
+        "retainedMean": 3264.0979082844715,
+        "savingPctMean": 27.907709560322527,
+        "reorderPctMean": 1.7494724466011637
+      },
+      "durationS": {
+        "fixedMean": 659.6188754720886,
+        "customMean": 455.85635100104986,
+        "customMin": 231.32381179590294,
+        "customMax": 596.5746592925519,
+        "retainedMean": 464.9306918968233,
+        "savingPctMean": 30.890948098658615,
+        "reorderPctMean": 1.5362233309885602
+      },
+      "energyWh": {
+        "fixedMean": 31.10362316676129,
+        "customMean": 21.360072180918092,
+        "customMin": 10.892705165409089,
+        "customMax": 28.068914696150806,
+        "retainedMean": 21.775979471974377,
+        "savingPctMean": 31.326096428070198,
+        "reorderPctMean": 1.5035411485985404
+      },
+      "batteryPct": {
+        "fixedMean": 51.83937194460217,
+        "customMean": 35.60012030153013,
+        "customMin": 18.154508609015146,
+        "customMax": 46.781524493584676,
+        "retainedMean": 36.29329911995729,
+        "savingPctMean": 31.3260964280702,
+        "reorderPctMean": 1.5035411485985395
+      }
+    }
+  },
+  "model": {
+    "cruiseMps": 8,
+    "orbitMps": 3,
+    "captureS": 2,
+    "cruiseW": 165,
+    "orbitW": 185,
+    "hoverW": 175,
+    "batteryWh": 60
+  },
+  "example": "gate|library|admin",
+  "figures": {
+    "route": {
+      "size": [
+        3000,
+        2250
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "824fb90a5788c41804e3a75fdc62e40c579e3aee10057b2e9a28f44386d86ad6"
+    },
+    "metrics": {
+      "size": [
+        3750,
+        1635
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "828eda4c73287d9909d8f42e7b4e9da7a141f847a1b6857d3d842f3a3823eb38"
+    }
+  },
+  "dataSha256": "feb7e6886b6c87c9e5cad5541d73f5001cac4d7bb21c0f043abd632437c2a82f",
+  "csvSha256": "eb1f93791fbdd1561e0baa66ded6ce4717a00fd1a39901c44156ff7b778c8c7e",
+  "versions": {
+    "numpy": "1.21.5",
+    "matplotlib": "3.5.1",
+    "node": "v20.20.2"
+  }
+}

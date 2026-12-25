@@ -1,0 +1,197 @@
+{
+  "model": "whu_campus_blender_full.glb",
+  "sha256": "b9ce4ebda8de42c0711600b758fb0d971c2938ccfb4b1e256597285b027c4edf",
+  "blender": "3.0.1",
+  "renderer": "EEVEE",
+  "samples": 64,
+  "previews": {
+    "01_campus.png": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "sha256": "109478e4e312e8530982aed1449b4bb40dbd8cf6809a36f67b13fb7fd904df98",
+      "samples": 64
+    },
+    "02_library.png": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "sha256": "2e6695bb97e895c4b0cec690e60eb01b70c9f9c59ca62e968bc4a35c08bacfec",
+      "samples": 64
+    },
+    "03_gate.png": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "sha256": "e477707a38e1869c41b176609575a59351c52e56268e416db5960c1f99c960d5",
+      "samples": 64
+    },
+    "trees_after.jpg": {
+      "dimensions": [
+        1280,
+        800
+      ],
+      "sha256": "0c3aa1ce6eca1484fc2951787f12296211518d794b57c78057cc069fe89c6088",
+      "samples": 32
+    },
+    "trees_before.jpg": {
+      "dimensions": [
+        1280,
+        800
+      ],
+      "sha256": "ab52c424d68fce08f46a174cab0c6b1e08bdb674c26a17de55c23286c8d3623f",
+      "samples": 32
+    },
+    "facades_before.jpg": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "sha256": "33163893f0c9350277731459a5848108fb8b0b090999042cf3e648af89ff1e8d",
+      "samples": 48
+    },
+    "facades_after.jpg": {
+      "dimensions": [
+        1440,
+        900
+      ],
+      "sha256": "85f576f464a960b23213487a3b723abc346befcf78649111ffe3d874857e92f0",
+      "samples": 48
+    }
+  },
+  "gltfValidator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 4,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 4096x3464.",
+        "severity": 2,
+        "pointer": "/images/0"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 1024x242.",
+        "severity": 2,
+        "pointer": "/images/4"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 1024x242.",
+        "severity": 2,
+        "pointer": "/images/5"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 1254x1254.",
+        "severity": 2,
+        "pointer": "/images/7"
+      }
+    ],
+    "truncated": false
+  },
+  "threeGLTFLoader": {
+    "view": "campus",
+    "three": "169",
+    "gpu": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 4060 Ti/PCIe/SSE2, OpenGL 4.5.0)",
+    "viewport": "1920x1080 MSAA",
+    "frames": 180,
+    "fps": 60.006000603875464,
+    "p95ms": 16.800000190734863,
+    "calls": 18,
+    "triangles": 432537,
+    "glError": 0,
+    "maxSurfaceRaycastDifferenceM": 1.49097068025128e-08,
+    "anchorsInInitialFrustum": 10
+  },
+  "benchmarkScope": "Only the GLB, a hemisphere light and a directional light. Rotating perspective view. Frame rate includes display synchronization.",
+  "baseline": {
+    "command": "bash scripts/verify.sh",
+    "scope": "isolated copy with matching baseline hashes",
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0,
+    "scenarios": 57,
+    "originalSHA256Matched": 181
+  },
+  "las": {
+    "sizeMtimeCtimeUnchanged": 4,
+    "readMode": "rb",
+    "returnsInExtent": 506369880
+  },
+  "comparisonSourceSha256": "6fdc84217ddd3898e1c076d0fb9938e9950bae5a648b975c806b7d718bc6c3ab",
+  "foliage": {
+    "detailedTrees": 1068,
+    "geometry": "three side profiles plus arched nadir crown, detailed forks near POIs",
+    "source": "LAS height envelope + orthophoto tint + synthetic leaf atlas",
+    "alphaMode": "MASK",
+    "trunkLocations": "estimated, not surveyed",
+    "trees": 9425,
+    "atlasSHA256": "ffa8785884ca321bd54c1ee7c2a18d50d8b8c49283e2d7f3469a67a2ae8479b2"
+  },
+  "nearGrove": {
+    "view": "grove",
+    "three": "169",
+    "gpu": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 4060 Ti/PCIe/SSE2, OpenGL 4.5.0)",
+    "viewport": "1920x1080 MSAA",
+    "frames": 180,
+    "fps": 60,
+    "p95ms": 16.800000190734863,
+    "calls": 13,
+    "triangles": 432467,
+    "glError": 0,
+    "maxSurfaceRaycastDifferenceM": 1.49097068025128e-08,
+    "anchorsInInitialFrustum": 10
+  },
+  "facadeComparisonSourceSha256": "bcac113a6a9b2fb11ba958968cbec03f8995bfcb13be6571a2071b7e919f2f7c",
+  "rebuildFromDerivedGridsByteIdentical": true,
+  "facadeRGB": {
+    "method": "LAS high-byte RGB, robust facade plane fitting and confidence-weighted color fields. Procedural infill for windows, stone joints, shading and missing areas.",
+    "source": [
+      {
+        "file": "1.las",
+        "format": 8,
+        "wallCandidates": 49509215
+      },
+      {
+        "file": "2.las",
+        "format": 3,
+        "wallCandidates": 2628521
+      },
+      {
+        "file": "3.las",
+        "format": 8,
+        "wallCandidates": 19057609
+      },
+      {
+        "file": "4.las",
+        "format": 3,
+        "wallCandidates": 0,
+        "status": "outside extent"
+      }
+    ],
+    "projectedSamples": 11714979,
+    "voxelSizeM": 0.125,
+    "panels": 2903,
+    "panelsWithSamples": 2822,
+    "panelsWith20Samples": 2798,
+    "sampledAreaFraction": 0.17118,
+    "buildingsWith20Samples": 327,
+    "atlasSize": 4096,
+    "texelsPerMeter": {
+      "Windows": 4.0,
+      "Arcade": 12.6
+    }
+  },
+  "unchangedFromPreviousGLB": [
+    "position arrays",
+    "index arrays",
+    "POI anchor nodes",
+    "orthophoto JPEG"
+  ]
+}

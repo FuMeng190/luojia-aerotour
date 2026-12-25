@@ -1,0 +1,267 @@
+[
+  {
+    "id": "whu_blender_full",
+    "dataset": "whu_real",
+    "isWHU": true,
+    "label": "珞珈十景全景 · 三维实景漫游",
+    "shortLabel": "珞珈全景",
+    "description": "完整覆盖 1430×1210m 与全部 10 个武大地标：连续地形、东湖水面、329 栋建筑（LAS 立面取色 + 4K 正射屋顶）、9,425 株树木与武大牌坊/老图/老斋舍精细建模",
+    "url": "/models/whu_campus_blender_full.glb",
+    "format": "glb",
+    "gaussianCount": 432537,
+    "sizeMB": 29.06,
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "initialView": {
+      "pos": [
+        4.6,
+        31.6,
+        28.8
+      ],
+      "lookAt": [
+        0.3,
+        0.54,
+        -0.5
+      ],
+      "fov": 49
+    },
+    "recommendedPoiIds": [
+      "gate",
+      "wanlin",
+      "laozhaishe",
+      "library",
+      "sakura",
+      "lixuelou",
+      "admin",
+      "playground",
+      "songqing",
+      "lingbo"
+    ],
+    "isDefault": true
+  },
+  {
+    "id": "whu_real_core",
+    "dataset": "whu_real",
+    "isWHU": true,
+    "label": "真实武大实景扫描 · 樱顶文理核心区",
+    "shortLabel": "武大实景·核心区",
+    "description": "100% 真实彩色点云 Screened Poisson 三维重建（700×560m）：老图书馆、老斋舍、樱花大道、理学楼、行政楼、九一二操场、宋卿体育馆与万林博物馆",
+    "url": "/models/whu_real_core.rmesh",
+    "format": "rmesh",
+    "gaussianCount": 619960,
+    "sizeMB": 11.62,
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "initialView": {
+      "pos": [
+        -3.6,
+        5.2,
+        2.2
+      ],
+      "lookAt": [
+        0.2,
+        0.85,
+        -3.4
+      ],
+      "fov": 46
+    },
+    "recommendedPoiIds": [
+      "wanlin",
+      "sakura",
+      "laozhaishe",
+      "library",
+      "lixuelou",
+      "admin",
+      "playground",
+      "songqing"
+    ],
+    "isDefault": false
+  },
+  {
+    "id": "whu_real_sakura",
+    "dataset": "whu_real",
+    "isWHU": true,
+    "label": "真实武大实景特写 · 老图书馆与老斋舍",
+    "shortLabel": "武大特写·老图樱顶",
+    "description": "14 cm 超精细真实点云三维重建（280×250m）：老图书馆双层碧瓦飞檐、老斋舍拱门石阶与樱花大道实景",
+    "url": "/models/whu_real_sakura.rmesh",
+    "format": "rmesh",
+    "gaussianCount": 459968,
+    "sizeMB": 8.7,
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "initialView": {
+      "pos": [
+        -2.75,
+        2.05,
+        -3.95
+      ],
+      "lookAt": [
+        -1.52,
+        0.92,
+        -5.22
+      ],
+      "fov": 44
+    },
+    "recommendedPoiIds": [
+      "library",
+      "laozhaishe",
+      "sakura"
+    ],
+    "isDefault": false
+  },
+  {
+    "id": "whu_real_gate_wanlin",
+    "dataset": "whu_real",
+    "isWHU": true,
+    "label": "真实武大实景特写 · 武大牌坊与万林博物馆",
+    "shortLabel": "武大特写·牌坊万林",
+    "description": "22 cm 真实点云三维重建（620×480m）：国立武汉大学牌坊广场、起降坪与悬挑万林艺术博物馆实景",
+    "url": "/models/whu_real_gate_wanlin.rmesh",
+    "format": "rmesh",
+    "gaussianCount": 499987,
+    "sizeMB": 9.34,
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "initialView": {
+      "pos": [
+        -11.1,
+        2.25,
+        11.4
+      ],
+      "lookAt": [
+        -12.05,
+        0.15,
+        9.95
+      ],
+      "fov": 46
+    },
+    "recommendedPoiIds": [
+      "gate",
+      "wanlin"
+    ],
+    "isDefault": false
+  },
+  {
+    "id": "whu_real_admin_lingbo",
+    "dataset": "whu_real",
+    "isWHU": true,
+    "label": "真实武大实景特写 · 行政楼与东湖凌波门",
+    "shortLabel": "武大特写·行政凌波",
+    "description": "24 cm 真实点云三维重建（640×820m）：行政楼、宋卿体育馆、九一二操场与真实东湖凌波门栈桥",
+    "url": "/models/whu_real_admin_lingbo.rmesh",
+    "format": "rmesh",
+    "gaussianCount": 539980,
+    "sizeMB": 10.17,
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "initialView": {
+      "pos": [
+        2.2,
+        3.8,
+        3.6
+      ],
+      "lookAt": [
+        4.3,
+        0.65,
+        -0.8
+      ],
+      "fov": 46
+    },
+    "recommendedPoiIds": [
+      "admin",
+      "songqing",
+      "playground",
+      "lingbo"
+    ],
+    "isDefault": false
+  },
+  {
+    "id": "campus_250k",
+    "label": "[参考3DGS] 全景校园 · 25万点极速版",
+    "shortLabel": "南大25万点",
+    "description": "按重要性保留前 250,000 个高斯点，兼顾全景覆盖与极速巡航帧率",
+    "url": "/models/scene_250k.splat",
+    "format": "splat",
+    "gaussianCount": 250000,
+    "sizeMB": 7.63,
+    "cameraUp": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "initialView": {
+      "pos": [
+        0.08248929679393768,
+        6.312094988425573,
+        2.3660657346248626
+      ],
+      "lookAt": [
+        -0.4175107032060623,
+        1.1120949884255726,
+        -1.0339342653751373
+      ],
+      "fov": 50
+    },
+    "recommendedPoiIds": [
+      "gate",
+      "library",
+      "admin"
+    ],
+    "isDefault": false,
+    "dataset": "nju_demo",
+    "isWHU": false
+  },
+  {
+    "id": "campus_600k",
+    "label": "[参考3DGS] 全景校园 · 60万点标准版",
+    "shortLabel": "南大60万点",
+    "description": "Codex 原始交付完整模型（600,000 点），细节更完整，适合高配独显静览",
+    "url": "/models/scene.splat",
+    "format": "splat",
+    "gaussianCount": 600000,
+    "sizeMB": 18.31,
+    "cameraUp": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "initialView": {
+      "pos": [
+        0.08248929679393768,
+        6.312094988425573,
+        2.3660657346248626
+      ],
+      "lookAt": [
+        -0.4175107032060623,
+        1.1120949884255726,
+        -1.0339342653751373
+      ],
+      "fov": 50
+    },
+    "recommendedPoiIds": [
+      "gate",
+      "laozhaishe",
+      "library",
+      "admin"
+    ],
+    "isDefault": false,
+    "dataset": "nju_demo",
+    "isWHU": false
+  }
+]

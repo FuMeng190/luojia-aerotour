@@ -1,0 +1,64 @@
+{
+  "dataset": "Sheffield Cross",
+  "site": "Sheffield Park, Florida, USA",
+  "isWHU": false,
+  "isModelInput": false,
+  "license": "https://github.com/pierotofy/drone_dataset_sheffield_cross/blob/143f556ea3128835ab46cd694714f8f78319699b/LICENSE",
+  "images": [
+    {
+      "file": "DJI_0088.JPG",
+      "url": "/sample_aerial/DJI_0088.JPG",
+      "source": "https://raw.githubusercontent.com/pierotofy/drone_dataset_sheffield_cross/143f556ea3128835ab46cd694714f8f78319699b/DJI_0088.JPG",
+      "width": 4000,
+      "height": 3000,
+      "sha256": "233c9ed062e707f107bf9f4a9aa0278b005ef6f505cc207f453f9c2e9097b513",
+      "bytes": 5098623,
+      "camera": "FC300S",
+      "takenAt": "2018:04:29 12:10:16"
+    },
+    {
+      "file": "DJI_0118.JPG",
+      "url": "/sample_aerial/DJI_0118.JPG",
+      "source": "https://raw.githubusercontent.com/pierotofy/drone_dataset_sheffield_cross/143f556ea3128835ab46cd694714f8f78319699b/DJI_0118.JPG",
+      "width": 4000,
+      "height": 3000,
+      "sha256": "9799e855261f090c393d54deb65b10d61a29bdfa155c890892bd935a1346d787",
+      "bytes": 5230448,
+      "camera": "FC300S",
+      "takenAt": "2018:04:29 12:13:24"
+    },
+    {
+      "file": "DJI_0148.JPG",
+      "url": "/sample_aerial/DJI_0148.JPG",
+      "source": "https://raw.githubusercontent.com/pierotofy/drone_dataset_sheffield_cross/143f556ea3128835ab46cd694714f8f78319699b/DJI_0148.JPG",
+      "width": 4000,
+      "height": 3000,
+      "sha256": "7c102890bb5f3aa6951a37ec91bd96a00f4720310630ab8ece2958e779f56196",
+      "bytes": 5150200,
+      "camera": "FC300S",
+      "takenAt": "2018:04:29 12:20:53"
+    },
+    {
+      "file": "DJI_0178.JPG",
+      "url": "/sample_aerial/DJI_0178.JPG",
+      "source": "https://raw.githubusercontent.com/pierotofy/drone_dataset_sheffield_cross/143f556ea3128835ab46cd694714f8f78319699b/DJI_0178.JPG",
+      "width": 4000,
+      "height": 3000,
+      "sha256": "f2cd8ea4fefcded7dec8aab3f141909da5fe9d5b88f66892835f56e8de32bd02",
+      "bytes": 5033103,
+      "camera": "FC300S",
+      "takenAt": "2018:04:29 12:23:55"
+    },
+    {
+      "file": "DJI_0208.JPG",
+      "url": "/sample_aerial/DJI_0208.JPG",
+      "source": "https://raw.githubusercontent.com/pierotofy/drone_dataset_sheffield_cross/143f556ea3128835ab46cd694714f8f78319699b/DJI_0208.JPG",
+      "width": 4000,
+      "height": 3000,
+      "sha256": "90527674a9631183ee9da57f67192eb062f36bd8ca54ae3c8508bdee88623276",
+      "bytes": 4888527,
+      "camera": "FC300S",
+      "takenAt": "2018:04:29 12:26:58"
+    }
+  ]
+}
