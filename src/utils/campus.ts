@@ -2,6 +2,7 @@ import rawWhuReal from '../../data/whu_pois_real.json'
 import rawNjuExtended from '../../data/whu_pois_extended.json'
 import type { CameraFrame, CampusData, MissionPhase, POI, Theme, Vec3 } from '../core'
 import type { FlightStatus, PresetId } from '../types/app'
+import { assetUrl } from './assetUrl'
 
 export const whuRealCampusData = rawWhuReal as unknown as CampusData
 export const njuDemoCampusData = rawNjuExtended as unknown as CampusData
@@ -112,7 +113,18 @@ export function formatMMSS(seconds: number): string {
   return `${m.toString().padStart(2, '0')}:${rem.toString().padStart(2, '0')}`
 }
 
+let activeAudio: HTMLAudioElement | null = null
+
 export function stopNarration(): void {
+  if (activeAudio) {
+    try {
+      activeAudio.pause()
+      activeAudio.currentTime = 0
+    } catch {
+      // Ignore audio stop errors
+    }
+    activeAudio = null
+  }
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
     try {
       window.speechSynthesis.cancel()
@@ -122,27 +134,48 @@ export function stopNarration(): void {
   }
 }
 
-export function speakNarration(text: string, muted: boolean): void {
-  if (muted || typeof window === 'undefined' || !('speechSynthesis' in window)) return
+function speakWithBrowserFallback(text: string): void {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return
   try {
     const synth = window.speechSynthesis
     synth.cancel()
     const utter = new SpeechSynthesisUtterance(text)
     utter.lang = 'zh-CN'
-    utter.rate = 1.02
-    utter.pitch = 1.05
+    utter.rate = 0.96
+    utter.pitch = 1.02
     const voices = synth.getVoices()
     const preferred =
       voices.find(
         (v) =>
           v.lang.toLowerCase().startsWith('zh') &&
-          /xiaoxiao|xiaoyi|huihui|yaoyao|ting|meijia|female|女/i.test(v.name),
+          /xiaoxiao|xiaoyi|yunxi|huihui|yaoyao|ting|meijia|female|女/i.test(v.name),
       ) ?? voices.find((v) => v.lang.toLowerCase().startsWith('zh'))
     if (preferred) utter.voice = preferred
     synth.speak(utter)
   } catch {
     // Graceful degradation if speechSynthesis is unavailable
   }
+}
+
+export function speakNarration(text: string, muted: boolean, poiId?: string): void {
+  stopNarration()
+  if (muted || typeof window === 'undefined') return
+  if (poiId) {
+    const audio = new Audio(assetUrl(`/audio/narration/${poiId}.mp3`))
+    audio.preload = 'auto'
+    audio.volume = 0.95
+    activeAudio = audio
+    audio.addEventListener('ended', () => {
+      if (activeAudio === audio) activeAudio = null
+    })
+    audio.play().catch(() => {
+      // Fall back to browser speechSynthesis if audio fails to load or autoplay is blocked
+      if (activeAudio === audio) activeAudio = null
+      speakWithBrowserFallback(text)
+    })
+    return
+  }
+  speakWithBrowserFallback(text)
 }
 
 export function computeSavingPct(fixedVal: number, customVal: number): number {

@@ -676,7 +676,7 @@ export const SplatViewport = React.forwardRef<SplatViewportHandle, SplatViewport
                   setActivePoi(poi)
                   if (poi) {
                     setNarrationText(poi.narration)
-                    speakNarration(poi.narration, mutedRef.current)
+                    speakNarration(poi.narration, mutedRef.current, poi.id)
                   }
                 }
               } else if (frame.phase === 'CRUISE' || frame.phase === 'RTH') {
